@@ -1,0 +1,1 @@
+{"description":"土味大管家 — a gloriously tacky personal agent on a Fly.io Sprite (Hack-mas 2026)","license":"MIT","main":"server.js","name":"tuwei-butler","scripts":{"start":"node server.js"},"version":"1.0.0"}
